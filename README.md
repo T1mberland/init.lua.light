@@ -8,7 +8,7 @@ It keeps the setup deliberately lightweight:
 - personal keybindings
 - [`flash.nvim`](https://github.com/folke/flash.nvim) for fast navigation
 - [`lazy.nvim`](https://github.com/folke/lazy.nvim) for plugin management
-- separate keymaps for regular Neovim and VSCode Neovim
+- separate keymaps and Flash specs for regular Neovim and VSCode Neovim
 - no completion framework, LSP configuration, or large UI plugin collection
 
 ## Requirements
@@ -31,16 +31,18 @@ On the first launch, `lazy.nvim` and `flash.nvim` are installed automatically.
 ```text
 .
 ├── init.lua
-├── lua
-│   ├── config
-│   │   ├── keymaps.lua
-│   │   ├── lazy.lua
-│   │   └── options.lua
-│   ├── config_vscode
-│   │   └── keymaps.lua
-│   └── plugins
-│       └── flash.lua
-└── KEYBINDINGS.md
+├── KEYBINDINGS.md
+└── lua
+    ├── config
+    │   ├── keymaps.lua
+    │   ├── lazy.lua
+    │   └── options.lua
+    ├── config_vscode
+    │   └── keymaps.lua
+    ├── plugins
+    │   └── flash.lua
+    └── plugins_vscode
+        └── flash.lua
 ```
 
 See [KEYBINDINGS.md](KEYBINDINGS.md) for the mappings explicitly defined by this repository.
